@@ -1,0 +1,92 @@
+[
+  {
+    "q": "My pod keeps restarting and shows CrashLoopBackOff, how do I see why it crashed?",
+    "source": "kubernetes-crashloop.md",
+    "section": "Diagnose"
+  },
+  {
+    "q": "What does exit code 137 mean?",
+    "source": "kubernetes-crashloop.md",
+    "section": "Diagnose"
+  },
+  {
+    "q": "How do I stop a liveness probe killing my slow-starting app?",
+    "source": "kubernetes-crashloop.md",
+    "section": "Fix"
+  },
+  {
+    "q": "Requests fail with timeout acquiring db connection",
+    "source": "postgres-connection-pool.md",
+    "section": "Symptoms"
+  },
+  {
+    "q": "How do I find which queries are holding database connections?",
+    "source": "postgres-connection-pool.md",
+    "section": "Diagnose"
+  },
+  {
+    "q": "Should I just increase the pool size when connections run out?",
+    "source": "postgres-connection-pool.md",
+    "section": "Fix"
+  },
+  {
+    "q": "How do I undo a deployment in Kubernetes?",
+    "source": "deploy-rollback.md",
+    "section": "Kubernetes rollback"
+  },
+  {
+    "q": "Does rolling back revert the database migration?",
+    "source": "deploy-rollback.md",
+    "section": "Database migrations"
+  },
+  {
+    "q": "Should I fix forward or roll back during an incident?",
+    "source": "deploy-rollback.md",
+    "section": "When to roll back"
+  },
+  {
+    "q": "How do I check when a TLS certificate expires?",
+    "source": "tls-certificate-expiry.md",
+    "section": "Diagnose"
+  },
+  {
+    "q": "Why did cert-manager fail to renew the certificate?",
+    "source": "tls-certificate-expiry.md",
+    "section": "Diagnose"
+  },
+  {
+    "q": "No space left on device, what is using the disk?",
+    "source": "disk-full.md",
+    "section": "Diagnose"
+  },
+  {
+    "q": "How do I free space taken by old container images?",
+    "source": "disk-full.md",
+    "section": "Fix"
+  },
+  {
+    "q": "How fast must on-call acknowledge a SEV1 page?",
+    "source": "on-call-escalation.md",
+    "section": "Response times"
+  },
+  {
+    "q": "What counts as a SEV2?",
+    "source": "on-call-escalation.md",
+    "section": "Severity levels"
+  },
+  {
+    "q": "When do we write a postmortem?",
+    "source": "on-call-escalation.md",
+    "section": "Escalation"
+  },
+  {
+    "q": "What is the office wifi password?",
+    "source": null,
+    "section": null
+  },
+  {
+    "q": "How do I bake sourdough bread?",
+    "source": null,
+    "section": null
+  }
+]
