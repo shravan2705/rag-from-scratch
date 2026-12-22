@@ -6,10 +6,12 @@ A question-answering bot over your team's **on-call runbooks**, built with **no 
 database and no framework**, so every RAG step is a short file you can read and change.
 It runs **offline** out of the box. Add `--live` to have Claude write the answers.
 
-```
-docs/*.md ──► chunk ──► embed ──► store ──► retrieve top-k ──► answer with [citations]
-            chunker.py  embed.py  store.py   store.py          answer.py
-```
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="docs/flow-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="docs/flow-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/flow-dark.svg">
+  <img src="docs/flow-light.svg" width="100%" alt="Runbooks are split into chunks, embedded and stored. A question retrieves the top matching chunks, and the answer cites them. Questions the runbooks don't cover are refused.">
+</picture>
 
 ## Run it (Python 3.9+, nothing to install)
 
@@ -64,6 +66,13 @@ python3 ask.py --live "Should I just increase the pool size when connections run
 | 5. Answer | `rag/answer.py` | Answers only from retrieved chunks, cites `[n]`, refuses below a score threshold | Tune `MIN_SCORE` |
 
 ## Measure it, don't guess: `evaluate.py`
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="docs/results-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="docs/results-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/results-dark.svg">
+  <img src="docs/results-light.svg" width="100%" alt="The right section is ranked first for 62 percent of questions and is in the top three for 94 percent.">
+</picture>
 
 18 questions, each labelled with the document **and section** that answers it (for example
 "Fix", not "Symptoms"), plus 2 out-of-scope questions the bot should refuse. Real results:
