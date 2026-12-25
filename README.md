@@ -21,6 +21,7 @@ cd rag-from-scratch
 python3 build_index.py
 python3 ask.py "How do I undo a deployment in Kubernetes?"
 python3 evaluate.py
+python3 -m unittest discover -s tests    # 10 tests
 ```
 
 Real output:
@@ -51,7 +52,7 @@ With Claude writing the answer:
 
 ```bash
 pip install -r requirements.txt
-ant auth login            # or: export ANTHROPIC_API_KEY=...
+ant auth login            # or: export ANTHROPIC_API_KEY=...  (ant CLI: https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart)
 python3 ask.py --live "Should I just increase the pool size when connections run out?"
 ```
 
